@@ -18,5 +18,5 @@ If you're a webmail (e.g. gmail) user and want your account to be launched in a 
 ### Can I haz a permanently visible notification counter in ma top panel?
 Yes you can. Just install [this](https://github.com/pulb/shell-message-notifier) extension.
 
-### What's the purpose of "Mark as read"?
-"Mark as read" marks the selected email as "read", where "read" means "read by mailnag" (not by your email client). Mailnag does not notify you again about emails that are marked as read, even after a reboot.
+### What's the purpose of the "Mark as read" button?
+The "Mark as read" button marks the selected email as "read", where "read" means "read by mailnag" (not by your email client). Mailnag does not notify you again about emails that are marked as read, even after a reboot.
