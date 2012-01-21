@@ -16,7 +16,7 @@ Clicking a mail notification popup will open the default mail client specified i
 If you're a webmail (e.g. gmail) user and want your account to be launched in a browser, please install a tool like [gnome-gmail](http://gnome-gmail.sourceforge.net/).
 
 ### Can I haz a permanently visible notification counter in ma top panel?
-Yes you can. Just install [this](https://github.com/pulb/shell-message-notifier) extensions.
+Yes you can. Just install [this](https://github.com/pulb/shell-message-notifier) extension.
 
 ### What's the purpose of "Mark as read"?
 "Mark as read" marks the selected email as "read", where "read" means "read by mailnag" (not by your email client). Mailnag does not notify you again about emails that are marked as read, even after a reboot.
