@@ -1,5 +1,6 @@
 ## How do I make it work with GMail?
-Enter the following information in the account window:  
+Enter the following information in the account window:
+
 **Account type:** IMAP  
 **Account name:** &lt;choose a meaningful name>  
 **User:** &lt;your name>@googlemail.com  
