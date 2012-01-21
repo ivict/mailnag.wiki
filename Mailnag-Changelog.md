@@ -1,7 +1,4 @@
-Mailnag Changelog
-
-Version 0.4 (2012-01-15):
-=========================
+## Version 0.4 (2012-01-15):
 * Much improved IMAP IDLE support
 * Reconnect if a connection has been lost (e.g. after standby)
 * Use GNOMEs default mail client
@@ -12,9 +9,7 @@ Version 0.4 (2012-01-15):
 * Updated translations
 * Bugfixes
 
-
-Version 0.3 (2011-11-27):
-=========================
+## Version 0.3 (2011-11-27):
 * Support for IMAP-Push notifications (thanks tony747!)
 * Single/summary notification modes
 * Support for GNOME 3.2 notification counters (single mode only)
@@ -27,16 +22,12 @@ Version 0.3 (2011-11-27):
 * Lots of bugfixes, rewritten code and refactoring
 * New translations
 
-Please note that this release breaks existing config files (for the first and last time),
+Please note that this release breaks existing config files (for the first and last time),  
 so make sure to delete ~/.config/mailnag/mailnag.cfg before upgrading.
 
-
-Version 0.2 (2011-10-17):
-=========================
+## Version 0.2 (2011-10-17):
 * Added many new translations
 * Bugfixes
 
-
-Version 0.1 (2011-07-06):
-=========================
+## Version 0.1 (2011-07-06):
 * Initial release
