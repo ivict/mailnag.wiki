@@ -1,0 +1,21 @@
+## How do I make it work with GMail?
+Enter the following information in the account window:
+**Account type:** IMAP  
+**Account name:** &lt;choose a meaningful name>  
+**User:** &lt;your name>@googlemail.com  
+**Password:** &lt;your password>  
+**Server:** imap.googlemail.com  
+**Port:** &lt;leave blank>  
+**Folder:** &lt;leave blank>  
+[x] Enable Push-IMAP  
+[x] Enable SSL
+
+## Where do I specify my email client?
+Clicking a mail notification popup will open the default mail client specified in `System Settings -> System Info -> Default Applications`.  
+If you're a webmail (e.g. gmail) user and want your account to be launched in a browser, please install a tool like [gnome-gmail](http://gnome-gmail.sourceforge.net/).
+
+## Can I haz a permanently visible notification counter?
+Yes you can. Just install [this](https://github.com/pulb/shell-message-notifier) extensions.
+
+## What's the purpose of "Mark as read"?
+"Mark as read" marks the selected email as "read", where "read" means "read by mailnag" (not by your email client). Mailnag does not notify you again about emails that are marked as read, even after a reboot.
