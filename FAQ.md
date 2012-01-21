@@ -15,7 +15,7 @@ Enter the following information in the account window:
 Clicking a mail notification popup will open the default mail client specified in `System Settings -> System Info -> Default Applications`.  
 If you're a webmail (e.g. gmail) user and want your account to be launched in a browser, please install a tool like [gnome-gmail](http://gnome-gmail.sourceforge.net/).
 
-## Can I haz a permanently visible notification counter?
+## Can I haz a permanently visible notification counter in ma top panel?
 Yes you can. Just install [this](https://github.com/pulb/shell-message-notifier) extensions.
 
 ## What's the purpose of "Mark as read"?
