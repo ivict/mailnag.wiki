@@ -1,4 +1,4 @@
-## Version 0.4.2 (2012-07-09):
+## Version 0.4.2 (2012-07-10):
 * Bugfix: enable gettext fallback language
 
 ## Version 0.4.1 (2012-05-21):
