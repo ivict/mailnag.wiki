@@ -1,3 +1,6 @@
+## Version 0.4.2 (2012-07-09):
+* Bugfix: enable gettext fallback language
+
 ## Version 0.4.1 (2012-05-21):
 * Fixed some crashes and connection issues
 * Use unicode for translated strings
