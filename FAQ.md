@@ -3,7 +3,7 @@ Enter the following information in the account window:
 
 **Account type:** IMAP  
 **Account name:** &lt;choose a meaningful name>  
-**User:** &lt;your name>@googlemail.com  
+**User:** &lt;your name>@gmail.com  
 **Password:** &lt;your password>  
 **Server:** imap.googlemail.com  
 **Port:** &lt;leave blank>  
