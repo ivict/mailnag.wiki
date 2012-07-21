@@ -5,7 +5,7 @@ Enter the following information in the account window:
 **Account name:** &lt;choose a meaningful name>  
 **User:** &lt;your name>@gmail.com  
 **Password:** &lt;your password>  
-**Server:** imap.googlemail.com  
+**Server:** imap.gmail.com  
 **Port:** &lt;leave blank>  
 **Folder:** &lt;leave blank>  
 [x] Enable Push-IMAP  
