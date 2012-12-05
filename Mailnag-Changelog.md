@@ -9,8 +9,8 @@
 IMPORTANT NOTES:
   - Packagers should incorporate the new dependecy list.
   - The new keyring binding stores credentials in ~/.local/share/keyrings 
-    instead of in ~/.gnome2/keyrings. So you probably have to fire up 
-    mailnag_config and re-enter your mail account password(s).
+    instead of in ~/.gnome2/keyrings.  
+    So you probably have to fire up mailnag_config and re-enter your mail account password(s).
 
 
 ## Version 0.4.4 (2012-10-20):
