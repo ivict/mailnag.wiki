@@ -13,9 +13,10 @@
 * Fixes for various major and minor bugs
 * New icon by Reda Lazri
 
-IMPORTANT NOTES: 
+IMPORTANT NOTES:  
+
 The fileformat of the config file has changed.  
-It's highly recommended to rename/backup your 
+It's highly recommended to rename/backup your  
 current config file (~/.config/mailnag/mailnag.cfg).
 
 
