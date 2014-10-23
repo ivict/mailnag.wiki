@@ -7,7 +7,7 @@ Enter the following information in the account window:
 **Password:** &lt;your password>  
 **Server:** imap.gmail.com  
 **Port:** &lt;leave blank>  
-**Folder:** &lt;leave blank>  
+**Folders:** &lt;leave blank>  
 [x] Enable Push-IMAP  
 [x] Enable SSL
 
