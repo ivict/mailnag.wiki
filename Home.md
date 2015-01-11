@@ -1,4 +1,6 @@
-Welcome to the mailnag wiki!
+# mailnag
+Mailnag.
 
-[FAQ](https://github.com/pulb/mailnag/wiki/FAQ)  
-[Changelog](https://github.com/pulb/mailnag/wiki/Mailnag-Changelog)
+[Forked from origin](https://github.com/pulb/mailnag)
+
+Add branch for Debian Wheezy
